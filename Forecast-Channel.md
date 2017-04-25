@@ -1783,7 +1783,7 @@
 <tr>
 <th> 007D
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-007D.png" class="image"><img alt="ForecastChannel-007D.png" src="https://devwiki.rc24.xyz/images/c/c4/ForecastChannel-007D.png" width="283" height="149" /></a>
+<th> <a href="https://devwiki.rc24.xyz/images/devwiki/ForecastChannel-007D.png" class="image"><img alt="ForecastChannel-007D.png" src="https://devwiki.rc24.xyz/images/c/c4/ForecastChannel-007D.png" width="283" height="149" /></a>
 </th>
 <th> 807D
 </th>
