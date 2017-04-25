@@ -1,7 +1,7 @@
 ## Header
 Data Type|Name|Notes
 :-----:|:-----:|:-----:
-u32 |Version |v1 of News Channel is set to 0, v2 of News Channel is set to 512.
+u32 |Version |v1 of News Channel is set to 256, v2 of News Channel is set to 512.
 u32 |File Size | 
 u32 |CRC32 | 
 u32 |Updated Timestamp |Timestamp is minutes since 2000.
