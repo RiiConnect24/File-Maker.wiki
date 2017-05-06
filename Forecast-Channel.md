@@ -183,8 +183,8 @@
 </th>
 <th>
 </th></tr></table>
-<h3>Long Forecast Table>
-
+<h3>Long Forecast Table</h3>
+<table class="wikitable">
 <tr>
 <th scope="col"> Data Type
 </th>
