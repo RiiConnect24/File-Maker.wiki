@@ -1,5 +1,4 @@
-<h2><span class="mw-headline" id="File_Structure">File Structure</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=2" title="Edit section: File Structure">edit</a><span class="mw-editsection-bracket">]</span></span></h2>
-<h3><span class="mw-headline" id="Header">Header</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=3" title="Edit section: Header">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<h2>File Structure</h2>
 <table class="wikitable">
 
 <tr>
@@ -184,8 +183,7 @@
 </th>
 <th>
 </th></tr></table>
-<h3><span class="mw-headline" id="Long_Forecast_Table">Long Forecast Table</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=4" title="Edit section: Long Forecast Table">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
-<table class="wikitable">
+<h3>Long Forecast Table>
 
 <tr>
 <th scope="col"> Data Type
@@ -880,7 +878,7 @@
 </th>
 <th>
 </th></tr></table>
-<h3><span class="mw-headline" id="Wind_Directions">Wind Directions</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=5" title="Edit section: Wind Directions">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<h3>Wind Directions</h3>
 <table class="wikitable">
 <tr>
 <th scope="col"> Number
@@ -972,7 +970,7 @@
 </th>
 <th> N
 </th></tr></table>
-<h3><span class="mw-headline" id="Short_Forecast_Table">Short Forecast Table</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=6" title="Edit section: Short Forecast Table">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<h3>Short Forecast Table</h3>
 <table class="wikitable">
 
 <tr>
@@ -1339,7 +1337,7 @@
 </th>
 <th> Only used for the Japanese version of this Channel.
 </th></tr></table>
-<h3><span class="mw-headline" id="Weather_Condition_Codes_Table">Weather Condition Codes Table</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=7" title="Edit section: Weather Condition Codes Table">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<h3>Weather Condition Codes Table</h3>
 <table class="wikitable">
 
 <tr>
@@ -1370,8 +1368,8 @@
 </th>
 <th>
 </th></tr></table>
-<h4><span class="mw-headline" id="Weather_Icons">Weather Icons</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=8" title="Edit section: Weather Icons">edit</a><span class="mw-editsection-bracket">]</span></span></h4>
-<h5><span class="mw-headline" id="Japan">Japan</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=9" title="Edit section: Japan">edit</a><span class="mw-editsection-bracket">]</span></span></h5>
+<h4>Weather Icons</h4>
+<h5>Japan</h5>
 <table class="wikitable">
 
 <tr>
@@ -1679,7 +1677,7 @@
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0021.png" />
 </th></tr></table>
-<h5><span class="mw-headline" id="International">International</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=10" title="Edit section: International">edit</a><span class="mw-editsection-bracket">]</span></span></h5>
+<h5>International</h5>
 <table class="wikitable">
 
 <tr>
@@ -1931,7 +1929,7 @@
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/007E.png" />
 </th></tr></table>
-<h3><span class="mw-headline" id="UV_Index_Table">UV Index Table</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=11" title="Edit section: UV Index Table">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<h3>UV Index Table</h3>
 <table class="wikitable">
 
 <tr>
@@ -1955,7 +1953,7 @@
 </th>
 <th>
 </th></tr></table>
-<h3><span class="mw-headline" id="Laundry_Index_Table">Laundry Index Table</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=12" title="Edit section: Laundry Index Table">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<h3>Laundry Index Table</h3>
 <table class="wikitable">
 
 <tr>
@@ -1979,7 +1977,7 @@
 </th>
 <th>
 </th></tr></table>
-<h3><span class="mw-headline" id="Pollen_Count_Table">Pollen Count Table</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=13" title="Edit section: Pollen Count Table">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<h3>Pollen Count Table</h3>
 <table class="wikitable">
 
 <tr>
@@ -2003,7 +2001,7 @@
 </th>
 <th>
 </th></tr></table>
-<h3><span class="mw-headline" id="Location_Table">Location Table</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=14" title="Edit section: Location Table">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
+<h3>Location Table</h3>
 <table class="wikitable">
 
 <tr>
