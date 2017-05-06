@@ -1386,49 +1386,89 @@
 <th> 0001
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0001.png" />
+</th>
+<th> 8001
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/8001.png" />
 </th></tr>
 <tr>
 <th> 0002
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0002.png" />
+</th>
+<th> 8002
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/8002.png" />
 </th></tr>
 <tr>
 <th> 0003
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0003.png" />
+</th>
+<th> 8003
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/8003.png" />
 </th></tr>
 <tr>
 <th> 0004
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0004.png" />
+</th>
+<th> 8004
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/8004.png" />
 </th></tr>
 <tr>
 <th> 0005
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0005.png" />
+</th>
+<th> 8005
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/8005.png" />
 </th></tr>
 <tr>
 <th> 0006
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0006.png" />
+</th>
+<th> 8006
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/8006.png" />
 </th></tr>
 <tr>
 <th> 0007
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0007.png" />
+</th>
+<th> 8007
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/8007.png" />
 </th></tr>
 <tr>
 <th> 0008
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0008.png" />
+</th>
+<th> 8008
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/8008.png" />
 </th></tr>
 <tr>
 <th> 0009
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0009.png" />
+</th>
+<th> 8009
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/8009.png" />
 </th></tr>
 <tr>
 <th> 000A
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/000A.png" />
+</th>
+<th> 800A
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/000A.png" />
 </th></tr>
@@ -1436,9 +1476,17 @@
 <th> 000B
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/000B.png" />
+</th>
+<th> 800B
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/800B.png" />
 </th></tr>
 <tr>
 <th> 000C
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/000C.png" />
+</th>
+<th> 800C
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/000C.png" />
 </th></tr>
@@ -1446,9 +1494,17 @@
 <th> 000D
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/000D.png" />
+</th>
+<th> 800D
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/000D.png" />
 </th></tr>
 <tr>
 <th> 000E
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/000E.png" />
+</th>
+<th> 800E
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/000E.png" />
 </th></tr>
@@ -1456,9 +1512,17 @@
 <th> 000F
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/000F.png" />
+</th>
+<th> 800F
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/800F.png" />
 </th></tr>
 <tr>
 <th> 0010
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/0010.png" />
+</th>
+<th> 8010
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0010.png" />
 </th></tr>
@@ -1466,9 +1530,17 @@
 <th> 0011
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0011.png" />
+</th>
+<th> 8011
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/0011.png" />
 </th></tr>
 <tr>
 <th> 0012
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/0012.png" />
+</th>
+<th> 8012
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0012.png" />
 </th></tr>
@@ -1476,14 +1548,26 @@
 <th> 0013
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0013.png" />
+</th>
+<th> 80133
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/0013.png" />
 </th></tr>
 <tr>
 <th> 0014
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0014.png" />
+</th>
+<th> 8014
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/8014.png" />
 </th></tr>
 <tr>
 <th> 0015
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/0015.png" />
+</th>
+<th> 8015
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0015.png" />
 </th></tr>
@@ -1491,14 +1575,26 @@
 <th> 0016
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0016.png" />
+</th>
+<th> 8016
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/0016.png" />
 </th></tr>
 <tr>
 <th> 0017
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0017.png" />
+</th>
+<th> 8017
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/8017.png" />
 </th></tr>
 <tr>
 <th> 0018
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/0018.png" />
+</th>
+<th> 8018
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0018.png" />
 </th></tr>
@@ -1506,9 +1602,17 @@
 <th> 0019
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0019.png" />
+</th>
+<th> 8019
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/0019.png" />
 </th></tr>
 <tr>
 <th> 001A
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/001A.png" />
+</th>
+<th> 801A
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/001A.png" />
 </th></tr>
@@ -1516,9 +1620,17 @@
 <th> 001B
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/001B.png" />
+</th>
+<th> 801B
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/801B.png" />
 </th></tr>
 <tr>
 <th> 001C
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/001C.png" />
+</th>
+<th> 801C
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/001C.png" />
 </th></tr>
@@ -1526,9 +1638,17 @@
 <th> 001D
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/001D.png" />
+</th>
+<th> 801D
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/801D.png" />
 </th></tr>
 <tr>
 <th> 001E
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/001E.png" />
+</th>
+<th> 801E
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/001E.png" />
 </th></tr>
@@ -1536,14 +1656,26 @@
 <th> 001F
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/001F.png" />
+</th>
+<th> 801F
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/001F.png" />
 </th></tr>
 <tr>
 <th> 0020
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0020.png" />
+</th>
+<th> 8020
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/0020.png" />
 </th></tr>
 <tr>
 <th> 0021
+</th>
+<th> <img src="https://rc24.xyz/images/forecast_images/0021.png" />
+</th>
+<th> 8021
 </th>
 <th> <img src="https://rc24.xyz/images/forecast_images/0021.png" />
 </th></tr></table>
