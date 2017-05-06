@@ -1385,167 +1385,167 @@
 <tr>
 <th> 0001
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0001.png" class="image"><img alt="ForecastChannel-0001.png" src="https://devwiki.rc24.xyz/images/6/69/ForecastChannel-0001.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0001.png" />
 </th></tr>
 <tr>
 <th> 0002
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0002.png" class="image"><img alt="ForecastChannel-0002.png" src="https://devwiki.rc24.xyz/images/6/6e/ForecastChannel-0002.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0002.png" />
 </th></tr>
 <tr>
 <th> 0003
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0003.png" class="image"><img alt="ForecastChannel-0003.png" src="https://devwiki.rc24.xyz/images/a/ac/ForecastChannel-0003.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0003.png" />
 </th></tr>
 <tr>
 <th> 0004
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0004.png" class="image"><img alt="ForecastChannel-0004.png" src="https://devwiki.rc24.xyz/images/f/f6/ForecastChannel-0004.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0004.png" />
 </th></tr>
 <tr>
 <th> 0005
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0005.png" class="image"><img alt="ForecastChannel-0005.png" src="https://devwiki.rc24.xyz/images/a/af/ForecastChannel-0005.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0005.png" />
 </th></tr>
 <tr>
 <th> 0006
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0006.png" class="image"><img alt="ForecastChannel-0006.png" src="https://devwiki.rc24.xyz/images/3/38/ForecastChannel-0006.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0006.png" />
 </th></tr>
 <tr>
 <th> 0007
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0007.png" class="image"><img alt="ForecastChannel-0007.png" src="https://devwiki.rc24.xyz/images/9/97/ForecastChannel-0007.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0007.png" />
 </th></tr>
 <tr>
 <th> 0008
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0008.png" class="image"><img alt="ForecastChannel-0008.png" src="https://devwiki.rc24.xyz/images/a/ab/ForecastChannel-0008.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0008.png" />
 </th></tr>
 <tr>
 <th> 0009
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0009.png" class="image"><img alt="ForecastChannel-0009.png" src="https://devwiki.rc24.xyz/images/e/eb/ForecastChannel-0009.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0009.png" />
 </th></tr>
 <tr>
 <th> 000A
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-000A.png" class="image"><img alt="ForecastChannel-000A.png" src="https://devwiki.rc24.xyz/images/5/52/ForecastChannel-000A.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/000A.png" />
 </th></tr>
 <tr>
 <th> 000B
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-000B.png" class="image"><img alt="ForecastChannel-000B.png" src="https://devwiki.rc24.xyz/images/b/ba/ForecastChannel-000B.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/000B.png" />
 </th></tr>
 <tr>
 <th> 000C
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-000C.png" class="image"><img alt="ForecastChannel-000C.png" src="https://devwiki.rc24.xyz/images/f/f7/ForecastChannel-000C.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/000C.png" />
 </th></tr>
 <tr>
 <th> 000D
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-000D.png" class="image"><img alt="ForecastChannel-000D.png" src="https://devwiki.rc24.xyz/images/2/2e/ForecastChannel-000D.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/000D.png" />
 </th></tr>
 <tr>
 <th> 000E
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-000E.png" class="image"><img alt="ForecastChannel-000E.png" src="https://devwiki.rc24.xyz/images/5/50/ForecastChannel-000E.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/000E.png" />
 </th></tr>
 <tr>
 <th> 000F
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-000F.png" class="image"><img alt="ForecastChannel-000F.png" src="https://devwiki.rc24.xyz/images/b/b2/ForecastChannel-000F.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/000F.png" />
 </th></tr>
 <tr>
 <th> 0010
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0010.png" class="image"><img alt="ForecastChannel-0010.png" src="https://devwiki.rc24.xyz/images/2/2c/ForecastChannel-0010.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0010.png" />
 </th></tr>
 <tr>
 <th> 0011
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0011.png" class="image"><img alt="ForecastChannel-0011.png" src="https://devwiki.rc24.xyz/images/7/73/ForecastChannel-0011.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0011.png" />
 </th></tr>
 <tr>
 <th> 0012
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0012.png" class="image"><img alt="ForecastChannel-0012.png" src="https://devwiki.rc24.xyz/images/d/d7/ForecastChannel-0012.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0012.png" />
 </th></tr>
 <tr>
 <th> 0013
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0013.png" class="image"><img alt="ForecastChannel-0013.png" src="https://devwiki.rc24.xyz/images/2/2a/ForecastChannel-0013.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0013.png" />
 </th></tr>
 <tr>
 <th> 0014
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0014.png" class="image"><img alt="ForecastChannel-0014.png" src="https://devwiki.rc24.xyz/images/5/5b/ForecastChannel-0014.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0014.png" />
 </th></tr>
 <tr>
 <th> 0015
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0015.png" class="image"><img alt="ForecastChannel-0015.png" src="https://devwiki.rc24.xyz/images/0/0e/ForecastChannel-0015.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0015.png" />
 </th></tr>
 <tr>
 <th> 0016
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0016.png" class="image"><img alt="ForecastChannel-0016.png" src="https://devwiki.rc24.xyz/images/d/d5/ForecastChannel-0016.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0016.png" />
 </th></tr>
 <tr>
 <th> 0017
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0017.png" class="image"><img alt="ForecastChannel-0017.png" src="https://devwiki.rc24.xyz/images/9/90/ForecastChannel-0017.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0017.png" />
 </th></tr>
 <tr>
 <th> 0018
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0018.png" class="image"><img alt="ForecastChannel-0018.png" src="https://devwiki.rc24.xyz/images/9/9e/ForecastChannel-0018.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0018.png" />
 </th></tr>
 <tr>
 <th> 0019
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0019.png" class="image"><img alt="ForecastChannel-0019.png" src="https://devwiki.rc24.xyz/images/e/e5/ForecastChannel-0019.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0019.png" />
 </th></tr>
 <tr>
 <th> 001A
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-001A.png" class="image"><img alt="ForecastChannel-001A.png" src="https://devwiki.rc24.xyz/images/1/10/ForecastChannel-001A.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/001A.png" />
 </th></tr>
 <tr>
 <th> 001B
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-001B.png" class="image"><img alt="ForecastChannel-001B.png" src="https://devwiki.rc24.xyz/images/f/f0/ForecastChannel-001B.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/001B.png" />
 </th></tr>
 <tr>
 <th> 001C
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-001C.png" class="image"><img alt="ForecastChannel-001C.png" src="https://devwiki.rc24.xyz/images/3/34/ForecastChannel-001C.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/001C.png" />
 </th></tr>
 <tr>
 <th> 001D
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-001D.png" class="image"><img alt="ForecastChannel-001D.png" src="https://devwiki.rc24.xyz/images/b/b9/ForecastChannel-001D.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/001D.png" />
 </th></tr>
 <tr>
 <th> 001E
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-001E.png" class="image"><img alt="ForecastChannel-001E.png" src="https://devwiki.rc24.xyz/images/4/48/ForecastChannel-001E.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/001E.png" />
 </th></tr>
 <tr>
 <th> 001F
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-001F.png" class="image"><img alt="ForecastChannel-001F.png" src="https://devwiki.rc24.xyz/images/b/b3/ForecastChannel-001F.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/001F.png" />
 </th></tr>
 <tr>
 <th> 0020
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0020.png" class="image"><img alt="ForecastChannel-0020.png" src="https://devwiki.rc24.xyz/images/7/7e/ForecastChannel-0020.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0020.png" />
 </th></tr>
 <tr>
 <th> 0021
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0021.png" class="image"><img alt="ForecastChannel-0021.png" src="https://devwiki.rc24.xyz/images/7/74/ForecastChannel-0021.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0021.png" />
 </th></tr></table>
 <h5><span class="mw-headline" id="International">International</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=10" title="Edit section: International">edit</a><span class="mw-editsection-bracket">]</span></span></h5>
 <table class="wikitable">
@@ -1567,236 +1567,237 @@
 <tr>
 <th> 0065
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0065.png" class="image"><img alt="ForecastChannel-0065.png" src="https://devwiki.rc24.xyz/images/a/aa/ForecastChannel-0065.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0065.png" />
 </th>
 <th> 8065
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8065.png" class="image"><img alt="ForecastChannel-8065.png" src="https://devwiki.rc24.xyz/images/5/52/ForecastChannel-8065.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/8065.png" />
 </th></tr>
 <tr>
 <th> 0066
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0066.png" class="image"><img alt="ForecastChannel-0066.png" src="https://devwiki.rc24.xyz/images/2/2d/ForecastChannel-0066.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0066.png" />
 </th>
 <th> 8066
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8066.png" class="image"><img alt="ForecastChannel-8066.png" src="https://devwiki.rc24.xyz/images/8/86/ForecastChannel-8066.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/8066.png" />
 </th></tr>
 <tr>
 <th> 0067
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0067.png" class="image"><img alt="ForecastChannel-0067.png" src="https://devwiki.rc24.xyz/images/1/17/ForecastChannel-0067.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0067.png" />
 </th>
 <th> 8067
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8067.png" class="image"><img alt="ForecastChannel-8067.png" src="https://devwiki.rc24.xyz/images/5/57/ForecastChannel-8067.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/8067.png" />
 </th></tr>
 <tr>
 <th> 0068
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0068.png" class="image"><img alt="ForecastChannel-0068.png" src="https://devwiki.rc24.xyz/images/6/64/ForecastChannel-0068.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0068.png" />
 </th>
 <th> 8068
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8068.png" class="image"><img alt="ForecastChannel-8068.png" src="https://devwiki.rc24.xyz/images/f/f6/ForecastChannel-8068.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/8068.png" />
 </th></tr>
 <tr>
 <th> 0069
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0069.png" class="image"><img alt="ForecastChannel-0069.png" src="https://devwiki.rc24.xyz/images/a/ad/ForecastChannel-0069.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0069.png" />
 </th>
 <th> 8069
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8069.png" class="image"><img alt="ForecastChannel-8069.png" src="https://devwiki.rc24.xyz/images/5/5b/ForecastChannel-8069.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/8069.png" />
 </th></tr>
 <tr>
 <th> 006A
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-006A.png" class="image"><img alt="ForecastChannel-006A.png" src="https://devwiki.rc24.xyz/images/c/c1/ForecastChannel-006A.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/006A.png" />
 </th>
 <th> 806A
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-806A.png" class="image"><img alt="ForecastChannel-806A.png" src="https://devwiki.rc24.xyz/images/b/bd/ForecastChannel-806A.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/006A.png" />
 </th></tr>
 <tr>
 <th> 006B
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-006B.png" class="image"><img alt="ForecastChannel-006B.png" src="https://devwiki.rc24.xyz/images/8/80/ForecastChannel-006B.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/006B.png" />
 </th>
 <th> 806B
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-806B.png" class="image"><img alt="ForecastChannel-806B.png" src="https://devwiki.rc24.xyz/images/3/32/ForecastChannel-806B.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/806B.png" />
 </th></tr>
 <tr>
 <th> 006C
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-006C.png" class="image"><img alt="ForecastChannel-006C.png" src="https://devwiki.rc24.xyz/images/3/32/ForecastChannel-006C.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/006C.png" />
 </th>
 <th> 806C
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-806C.png" class="image"><img alt="ForecastChannel-806C.png" src="https://devwiki.rc24.xyz/images/9/95/ForecastChannel-806C.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/006C.png" />
 </th></tr>
 <tr>
 <th> 006D
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-006D.png" class="image"><img alt="ForecastChannel-006D.png" src="https://devwiki.rc24.xyz/images/3/33/ForecastChannel-006D.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/006D.png" />
 </th>
 <th> 806D
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-806D.png" class="image"><img alt="ForecastChannel-806D.png" src="https://devwiki.rc24.xyz/images/5/59/ForecastChannel-806D.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/006D.png" />
 </th></tr>
 <tr>
 <th> 006E
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-006E.png" class="image"><img alt="ForecastChannel-006E.png" src="https://devwiki.rc24.xyz/images/7/71/ForecastChannel-006E.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/006E.png" />
 </th>
 <th> 806E
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-806E.png" class="image"><img alt="ForecastChannel-806E.png" src="https://devwiki.rc24.xyz/images/3/3e/ForecastChannel-806E.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/006E.png" />
 </th></tr>
 <tr>
 <th> 006F
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-006F.png" class="image"><img alt="ForecastChannel-006F.png" src="https://devwiki.rc24.xyz/images/d/d6/ForecastChannel-006F.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/006F.png" />
 </th>
 <th> 806F
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-806F.png" class="image"><img alt="ForecastChannel-806F.png" src="https://devwiki.rc24.xyz/images/8/87/ForecastChannel-806F.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/006F.png" />
 </th></tr>
 <tr>
 <th> 0070
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0070.png" class="image"><img alt="ForecastChannel-0070.png" src="https://devwiki.rc24.xyz/images/7/71/ForecastChannel-0070.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0070.png" />
 </th>
 <th> 8070
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8070.png" class="image"><img alt="ForecastChannel-8070.png" src="https://devwiki.rc24.xyz/images/7/71/ForecastChannel-8070.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/8070.png" />
 </th></tr>
 <tr>
 <th> 0071
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0071.png" class="image"><img alt="ForecastChannel-0071.png" src="https://devwiki.rc24.xyz/images/6/6d/ForecastChannel-0071.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0071.png" />
 </th>
 <th> 8071
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8071.png" class="image"><img alt="ForecastChannel-8071.png" src="https://devwiki.rc24.xyz/images/0/04/ForecastChannel-8071.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0071.png" />
 </th></tr>
 <tr>
 <th> 0072
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0072.png" class="image"><img alt="ForecastChannel-0072.png" src="https://devwiki.rc24.xyz/images/d/d2/ForecastChannel-0072.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0072.png" />
 </th>
 <th> 8072
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8072.png" class="image"><img alt="ForecastChannel-8072.png" src="https://devwiki.rc24.xyz/images/f/f9/ForecastChannel-8072.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0072.png" />
 </th></tr>
 <tr>
 <th> 0073
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-007E.png" class="image"><img alt="ForecastChannel-007E.png" src="https://devwiki.rc24.xyz/images/2/28/ForecastChannel-007E.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0073.png" />
 </th>
 <th> 8073
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-807E.png" class="image"><img alt="ForecastChannel-807E.png" src="https://devwiki.rc24.xyz/images/4/43/ForecastChannel-807E.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0073.png" />
 </th></tr>
 <tr>
 <th> 0074
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0074.png" class="image"><img alt="ForecastChannel-0074.png" src="https://devwiki.rc24.xyz/images/f/fc/ForecastChannel-0074.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0074.png" />
 </th>
 <th> 8074
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8074.png" class="image"><img alt="ForecastChannel-8074.png" src="https://devwiki.rc24.xyz/images/c/c4/ForecastChannel-8074.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0074.png" />
 </th></tr>
 <tr>
 <th> 0075
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0075.png" class="image"><img alt="ForecastChannel-0075.png" src="https://devwiki.rc24.xyz/images/7/79/ForecastChannel-0075.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0075.png" />
 </th>
 <th> 8075
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8075.png" class="image"><img alt="ForecastChannel-8075.png" src="https://devwiki.rc24.xyz/images/9/90/ForecastChannel-8075.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/8075.png" />
 </th></tr>
 <tr>
 <th> 0076
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0076.png" class="image"><img alt="ForecastChannel-0076.png" src="https://devwiki.rc24.xyz/images/e/ef/ForecastChannel-0076.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0076.png" />
 </th>
 <th> 8076
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8076.png" class="image"><img alt="ForecastChannel-8076.png" src="https://devwiki.rc24.xyz/images/4/42/ForecastChannel-8076.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0076.png" />
 </th></tr>
 <tr>
 <th> 0077
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0077.png" class="image"><img alt="ForecastChannel-0077.png" src="https://devwiki.rc24.xyz/images/6/63/ForecastChannel-0077.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0077.png" />
 </th>
 <th> 8077
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8077.png" class="image"><img alt="ForecastChannel-8077.png" src="https://devwiki.rc24.xyz/images/4/4a/ForecastChannel-8077.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0077.png" />
 </th></tr>
 <tr>
 <th> 0078
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0078.png" class="image"><img alt="ForecastChannel-0078.png" src="https://devwiki.rc24.xyz/images/a/a6/ForecastChannel-0078.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0078.png" />
 </th>
 <th> 8078
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8078.png" class="image"><img alt="ForecastChannel-8078.png" src="https://devwiki.rc24.xyz/images/7/75/ForecastChannel-8078.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0078.png" />
 </th></tr>
 <tr>
 <th> 0079
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-0079.png" class="image"><img alt="ForecastChannel-0079.png" src="https://devwiki.rc24.xyz/images/3/3f/ForecastChannel-0079.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0079.png" />
 </th>
 <th> 8079
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-8079.png" class="image"><img alt="ForecastChannel-8079.png" src="https://devwiki.rc24.xyz/images/b/b8/ForecastChannel-8079.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/0079.png" />
 </th></tr>
 <tr>
 <th> 007A
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-007A.png" class="image"><img alt="ForecastChannel-007A.png" src="https://devwiki.rc24.xyz/images/f/f3/ForecastChannel-007A.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/007A.png" />
 </th>
 <th> 807A
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-807A.png" class="image"><img alt="ForecastChannel-807A.png" src="https://devwiki.rc24.xyz/images/9/9f/ForecastChannel-807A.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/007A.png" />
 </th></tr>
 <tr>
 <th> 007B
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-007B.png" class="image"><img alt="ForecastChannel-007B.png" src="https://devwiki.rc24.xyz/images/3/3c/ForecastChannel-007B.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/007B.png" />
 </th>
 <th> 807B
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-807B.png" class="image"><img alt="ForecastChannel-807B.png" src="https://devwiki.rc24.xyz/images/b/b1/ForecastChannel-807B.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/007B.png" />
 </th></tr>
 <tr>
 <th> 007C
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-007C.png" class="image"><img alt="ForecastChannel-007C.png" src="https://devwiki.rc24.xyz/images/7/7b/ForecastChannel-007C.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/007C.png" />
 </th>
 <th> 807C
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-807C.png" class="image"><img alt="ForecastChannel-807C.png" src="https://devwiki.rc24.xyz/images/8/85/ForecastChannel-807C.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/007C.png" />
 </th></tr>
 <tr>
 <th> 007D
 </th>
-<th> <a href="https://devwiki.rc24.xyz/images/devwiki/ForecastChannel-007D.png" class="image"><img alt="ForecastChannel-007D.png" src="https://devwiki.rc24.xyz/images/c/c4/ForecastChannel-007D.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/007D.png" />
+</th>
 </th>
 <th> 807D
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-807D.png" class="image"><img alt="ForecastChannel-807D.png" src="https://devwiki.rc24.xyz/images/d/d9/ForecastChannel-807D.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/007D.png" />
 </th></tr>
 <tr>
 <th> 007E
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-007E.png" class="image"><img alt="ForecastChannel-007E.png" src="https://devwiki.rc24.xyz/images/2/28/ForecastChannel-007E.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/007E.png" />
 </th>
 <th> 807E
 </th>
-<th> <a href="https://riiconnect24.nethttps://devwiki.rc24.xyz/images/devwiki/ForecastChannel-807E.png" class="image"><img alt="ForecastChannel-807E.png" src="https://devwiki.rc24.xyz/images/4/43/ForecastChannel-807E.png" width="283" height="149" /></a>
+<th> <img src="https://rc24.xyz/images/forecast_images/007E.png" />
 </th></tr></table>
 <h3><span class="mw-headline" id="UV_Index_Table">UV Index Table</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/index.php?title=Forecast_Channel&amp;action=edit&amp;section=11" title="Edit section: UV Index Table">edit</a><span class="mw-editsection-bracket">]</span></span></h3>
 <table class="wikitable">
