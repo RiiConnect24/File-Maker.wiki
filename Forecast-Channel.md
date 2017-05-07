@@ -1,2090 +1,320 @@
-<h2>File Structure</h2>
-<table class="wikitable">
+## Header
+| Data Type | Name | Notes |
+:-----:|:-----:|:-----:
+| u32 | Version | This seems to always be 0. |
+| u32 | File Size |  |
+| u32 | CRC32 |  |
+| u32 | Opening Timestamp | Timestamp is minutes since 2000. |
+| u32 | Closing Timestamp | Timestamp is minutes since 2000. |
+| u32 (little endian) | Country Code | See Country Codes for a list of country codes. |
+| u8 | Language Code | See Language Codes for a list of language codes. |
+| u8 | Unknown |  |
+| u8 | Unknown |  |
+| u8 | Padding |  |
+| u32 | Message Offset | If this is set, it will display a message at start. |
+| u32 | Long Forecast Entry Number | See #Long Forecast Table for the file structure. |
+| u32 | Long Forecast Table Offset |  |
+| u32 | Short Forecast Entry Number | See #Short Forecast Table for the file structure. |
+| u32 | Short Forecast Table Offset |  |
+| u32 | Weather Condition Codes Entry Number | See #Weather Condition Codes Table for the file structure. |
+| u32 | Weather Condition Codes Table Offset |  |
+| u32 | UV Index Entry Number | See #UV Index Table for the file structure. |
+| u32 | UV Index Table Offset |  |
+| u32 | Laundry Index Entry Number | See #Laundry Index Table for the file structure. |
+| u32 | Laundry Index Table Offset |  |
+| u32 | Pollen Count Entry Number | See #Pollen Count Table for the file structure. |
+| u32 | Pollen Count Table Offset |  |
+| u32 | Location Entry Number | See #Location Table for the file structure. |
+| u32 | Location Table Offset |  |
 
-<tr>
-<th scope="col"> Data Type
-</th>
-<th scope="col"> Name
-</th>
-<th scope="col"> Notes
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Version
-</th>
-<th> This seems to always be 0.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> File Size
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> CRC32
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Opening Timestamp
-</th>
-<th> Timestamp is minutes since 2000.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Closing Timestamp
-</th>
-<th> Timestamp is minutes since 2000.
-</th></tr>
-<tr>
-<th> u32 (little endian)
-</th>
-<th> Country Code
-</th>
-<th> See Country Codes for a list of country codes.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Language Code
-</th>
-<th> See Language Codes for a list of language codes.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Unknown
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Unknown
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Padding
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Message Offset
-</th>
-<th> If this is set, it will display a message at start.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Long Forecast Entry Number
-</th>
-<th> See <a href="#Long_Forecast_Table">#Long Forecast Table</a> for the file structure.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Long Forecast Table Offset
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Short Forecast Entry Number
-</th>
-<th> See <a href="#Short_Forecast_Table">#Short Forecast Table</a> for the file structure.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Short Forecast Table Offset
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Weather Condition Codes Entry Number
-</th>
-<th> See <a href="#Weather_Condition_Codes_Table">#Weather Condition Codes Table</a> for the file structure.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Weather Condition Codes Table Offset
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> UV Index Entry Number
-</th>
-<th> See <a href="#UV_Index_Table">#UV Index Table</a> for the file structure.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> UV Index Table Offset
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Laundry Index Entry Number
-</th>
-<th> See <a href="#Laundry_Index_Table">#Laundry Index Table</a> for the file structure.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Laundry Index Table Offset
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Pollen Count Entry Number
-</th>
-<th> See <a href="#Pollen_Count_Table">#Pollen Count Table</a> for the file structure.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Pollen Count Table Offset
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Location Entry Number
-</th>
-<th> See <a href="#Location_Table">#Location Table</a> for the file structure.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Location Table Offset
-</th>
-<th>
-</th></tr></table>
-<h3>Long Forecast Table</h3>
-<table class="wikitable">
-<tr>
-<th scope="col"> Data Type
-</th>
-<th scope="col"> Name
-</th>
-<th scope="col"> Notes
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Country Code
-</th>
-<th> See <a href="/index.php/Country_Codes" title="Country Codes">Country Codes</a> for a list of country codes.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Region Code
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Location Code
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Local Timestamp
-</th>
-<th> Timestamp is minutes since 2000.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Global Timestamp
-</th>
-<th> Timestamp is minutes since 2000.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Unknown
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Today Forecast
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Today 6 Hour Forecast (12 am to 6 am)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Today 6 Hour Forecast (6 am to 12 pm)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Today 6 Hour Forecast (12 pm to 6 pm)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Today 6 Hour Forecast (6 pm to 12 am)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today High Temperature in Celsius
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today High Temperature in Celsius Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today Low Temperature in Celsius
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today Low Temperature in Celsius Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today High Temperature in Fahrenheit
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today High Temperature in Fahrenheit Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today Low Temperature in Fahrenheit
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today Low Temperature in Fahrenheit Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today 6 Hour Precipitation (12 am to 6 am)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today 6 Hour Precipitation (6 am to 12 pm)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today 6 Hour Precipitation (12 pm to 6 pm)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today 6 Hour Precipitation (6 pm to 12 am)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today Wind Direction
-</th>
-<th> See <a href="#Wind_Directions">#Wind Directions</a> for the values.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today Wind Speed in Kilometers per Hour
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today Wind Speed in Miles Per Hour
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Tomorrow Forecast
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Tomorrow 6 Hour Forecast (12 am to 6 am)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Tomorrow 6 Hour Forecast (6 am to 12 pm)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Tomorrow 6 Hour Forecast (12 pm to 6 pm)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Tomorrow 6 Hour Forecast (6 pm to 12 am)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow High Temperature in Celsius
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow High Temperature in Celsius Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow Low Temperature in Celsius
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow Low Temperature in Celsius Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow High Temperature in Fahrenheit
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow High Temperature in Fahrenheit Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow Low Temperature in Fahrenheit
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow Low Temperature in Fahrenheit Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Tomorrow 6 Hour Precipitation (12 am to 6 am)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Tomorrow 6 Hour Precipitation (6 am to 12 pm)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Tomorrow 6 Hour Precipitation (12 pm to 6 pm)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Tomorrow 6 Hour Precipitation (6 pm to 12 am)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Tomorrow Wind Direction
-</th>
-<th> See <a href="#Wind_Directions">#Wind Directions</a> for the values.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Tomorrow Wind Speed in Kilometers per Hour
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> UV Index
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Laundry Index
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Pollen Count
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Padding
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Five Day Forecast Day 1
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 1 Temperature in Celsius High
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 1 Temperature in Celsius Low
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 1 Temperature in Fahrenheit High
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 1 Temperature in Fahrenheit Low
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 1 Precipitation
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Padding
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Five Day Forecast Day 2
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 2 Temperature in Celsius High
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 2 Temperature in Celsius Low
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 2 Temperature in Fahrenheit High
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 2 Temperature in Fahrenheit Low
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 2 Precipitation
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Padding
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Five Day Forecast Day 3
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 3 Temperature in Celsius High
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 3 Temperature in Celsius Low
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 3 Temperature in Fahrenheit High
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 3 Temperature in Fahrenheit Low
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 3 Precipitation
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Padding
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Five Day Forecast Day 4
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 4 Temperature in Celsius High
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 4 Temperature in Celsius Low
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 4 Temperature in Fahrenheit High
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 4 Temperature in Fahrenheit Low
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 4 Precipitation
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Padding
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Five Day Forecast Day 5
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 5 Temperature in Celsius High
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 5 Temperature in Celsius Low
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 5 Temperature in Fahrenheit High
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 5 Temperature in Fahrenheit Low
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 5 Precipitation
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Padding
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Five Day Forecast Day 6
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 6 Temperature in Celsius High
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 6 Temperature in Celsius Low
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 6 Temperature in Fahrenheit High
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 6 Temperature in Fahrenheit Low
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 6 Precipitation
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Padding
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Five Day Forecast Day 7
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 7 Temperature in Celsius High
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 7 Temperature in Celsius Low
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 7 Temperature in Fahrenheit High
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 7 Temperature in Fahrenheit Low
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Five Day Forecast Day 7 Precipitation
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Padding
-</th>
-<th>
-</th></tr></table>
-<h3>Wind Directions</h3>
-<table class="wikitable">
-<tr>
-<th scope="col"> Number
-</th>
-<th scope="col"> Value
-</th></tr>
-<tr>
-<th> 0
-</th>
-<th> None
-</th></tr>
-<tr>
-<th> 1
-</th>
-<th> NNE
-</th></tr>
-<tr>
-<th> 2
-</th>
-<th> NE
-</th></tr>
-<tr>
-<th> 3
-</th>
-<th> ENE
-</th></tr>
-<tr>
-<th> 4
-</th>
-<th> E
-</th></tr>
-<tr>
-<th> 5
-</th>
-<th> ESE
-</th></tr>
-<tr>
-<th> 6
-</th>
-<th> SE
-</th></tr>
-<tr>
-<th> 7
-</th>
-<th> SSE
-</th></tr>
-<tr>
-<th> 8
-</th>
-<th> S
-</th></tr>
-<tr>
-<th> 9
-</th>
-<th> SSW
-</th></tr>
-<tr>
-<th> 10
-</th>
-<th> SW
-</th></tr>
-<tr>
-<th> 11
-</th>
-<th> WSW
-</th></tr>
-<tr>
-<th> 12
-</th>
-<th> W
-</th></tr>
-<tr>
-<th> 13
-</th>
-<th> WNW
-</th></tr>
-<tr>
-<th> 14
-</th>
-<th> NW
-</th></tr>
-<tr>
-<th> 15
-</th>
-<th> NNW
-</th></tr>
-<tr>
-<th> 16
-</th>
-<th> N
-</th></tr></table>
-<h3>Short Forecast Table</h3>
-<table class="wikitable">
+## Long Forecast Table
+| Data Type | Name | Notes |
+:-----:|:-----:|:-----:
+| u8 | Country Code | See Country Codes for a list of country codes. |
+| u8 | Region Code |  |
+| u8 | Location Code |  |
+| u32 | Local Timestamp | Timestamp is minutes since 2000. |
+| u32 | Global Timestamp | Timestamp is minutes since 2000. |
+| u32 | Unknown |  |
+| u16 | Today Forecast |  |
+| u16 | Today 6 Hour Forecast (12 am to 6 am) |  |
+| u16 | Today 6 Hour Forecast (6 am to 12 pm) |  |
+| u16 | Today 6 Hour Forecast (12 pm to 6 pm) |  |
+| u16 | Today 6 Hour Forecast (6 pm to 12 am) |  |
+| s8 | Today High Temperature in Celsius |  |
+| s8 | Today High Temperature in Celsius Difference | Only used for the Japanese version of this Channel. |
+| s8 | Today Low Temperature in Celsius |  |
+| s8 | Today Low Temperature in Celsius Difference | Only used for the Japanese version of this Channel. |
+| s8 | Today High Temperature in Fahrenheit |  |
+| s8 | Today High Temperature in Fahrenheit Difference | Only used for the Japanese version of this Channel. |
+| s8 | Today Low Temperature in Fahrenheit |  |
+| s8 | Today Low Temperature in Fahrenheit Difference | Only used for the Japanese version of this Channel. |
+| u8 | Today 6 Hour Precipitation (12 am to 6 am) | Only used for the Japanese version of this Channel. |
+| u8 | Today 6 Hour Precipitation (6 am to 12 pm) | Only used for the Japanese version of this Channel. |
+| u8 | Today 6 Hour Precipitation (12 pm to 6 pm) | Only used for the Japanese version of this Channel. |
+| u8 | Today 6 Hour Precipitation (6 pm to 12 am) | Only used for the Japanese version of this Channel. |
+| u8 | Today Wind Direction | See #Wind Directions for the values. |
+| u8 | Today Wind Speed in Kilometers per Hour |  |
+| u8 | Today Wind Speed in Miles Per Hour |  |
+| u16 | Tomorrow Forecast |  |
+| u16 | Tomorrow 6 Hour Forecast (12 am to 6 am) |  |
+| u16 | Tomorrow 6 Hour Forecast (6 am to 12 pm) |  |
+| u16 | Tomorrow 6 Hour Forecast (12 pm to 6 pm) |  |
+| u16 | Tomorrow 6 Hour Forecast (6 pm to 12 am) |  |
+| s8 | Tomorrow High Temperature in Celsius |  |
+| s8 | Tomorrow High Temperature in Celsius Difference | Only used for the Japanese version of this Channel. |
+| s8 | Tomorrow Low Temperature in Celsius |  |
+| s8 | Tomorrow Low Temperature in Celsius Difference | Only used for the Japanese version of this Channel. |
+| s8 | Tomorrow High Temperature in Fahrenheit |  |
+| s8 | Tomorrow High Temperature in Fahrenheit Difference | Only used for the Japanese version of this Channel. |
+| s8 | Tomorrow Low Temperature in Fahrenheit |  |
+| s8 | Tomorrow Low Temperature in Fahrenheit Difference | Only used for the Japanese version of this Channel. |
+| u8 | Tomorrow 6 Hour Precipitation (12 am to 6 am) | Only used for the Japanese version of this Channel. |
+| u8 | Tomorrow 6 Hour Precipitation (6 am to 12 pm) | Only used for the Japanese version of this Channel. |
+| u8 | Tomorrow 6 Hour Precipitation (12 pm to 6 pm) | Only used for the Japanese version of this Channel. |
+| u8 | Tomorrow 6 Hour Precipitation (6 pm to 12 am) | Only used for the Japanese version of this Channel. |
+| u8 | Tomorrow Wind Direction | See #Wind Directions for the values. |
+| u8 | Tomorrow Wind Speed in Kilometers per Hour |  |
+| u8 | UV Index |  |
+| u8 | Laundry Index | Only used for the Japanese version of this Channel. |
+| u8 | Pollen Count | Only used for the Japanese version of this Channel. |
+| u8 | Padding |  |
+| u16 | Five Day Forecast Day 1 |  |
+| u8 | Five Day Forecast Day 1 Temperature in Celsius High |  |
+| u8 | Five Day Forecast Day 1 Temperature in Celsius Low |  |
+| u8 | Five Day Forecast Day 1 Temperature in Fahrenheit High |  |
+| u8 | Five Day Forecast Day 1 Temperature in Fahrenheit Low |  |
+| u8 | Five Day Forecast Day 1 Precipitation | Only used for the Japanese version of this Channel. |
+| u8 | Padding |  |
+| u16 | Five Day Forecast Day 2 |  |
+| u8 | Five Day Forecast Day 2 Temperature in Celsius High |  |
+| u8 | Five Day Forecast Day 2 Temperature in Celsius Low |  |
+| u8 | Five Day Forecast Day 2 Temperature in Fahrenheit High |  |
+| u8 | Five Day Forecast Day 2 Temperature in Fahrenheit Low |  |
+| u8 | Five Day Forecast Day 2 Precipitation | Only used for the Japanese version of this Channel. |
+| u8 | Padding |  |
+| u16 | Five Day Forecast Day 3 |  |
+| u8 | Five Day Forecast Day 3 Temperature in Celsius High |  |
+| u8 | Five Day Forecast Day 3 Temperature in Celsius Low |  |
+| u8 | Five Day Forecast Day 3 Temperature in Fahrenheit High |  |
+| u8 | Five Day Forecast Day 3 Temperature in Fahrenheit Low |  |
+| u8 | Five Day Forecast Day 3 Precipitation | Only used for the Japanese version of this Channel. |
+| u8 | Padding |  |
+| u16 | Five Day Forecast Day 4 |  |
+| u8 | Five Day Forecast Day 4 Temperature in Celsius High |  |
+| u8 | Five Day Forecast Day 4 Temperature in Celsius Low |  |
+| u8 | Five Day Forecast Day 4 Temperature in Fahrenheit High |  |
+| u8 | Five Day Forecast Day 4 Temperature in Fahrenheit Low |  |
+| u8 | Five Day Forecast Day 4 Precipitation | Only used for the Japanese version of this Channel. |
+| u8 | Padding |  |
+| u16 | Five Day Forecast Day 5 |  |
+| u8 | Five Day Forecast Day 5 Temperature in Celsius High |  |
+| u8 | Five Day Forecast Day 5 Temperature in Celsius Low |  |
+| u8 | Five Day Forecast Day 5 Temperature in Fahrenheit High |  |
+| u8 | Five Day Forecast Day 5 Temperature in Fahrenheit Low |  |
+| u8 | Five Day Forecast Day 5 Precipitation | Only used for the Japanese version of this Channel. |
+| u8 | Padding |  |
+| u16 | Five Day Forecast Day 6 | Only used for the Japanese version of this Channel. |
+| u8 | Five Day Forecast Day 6 Temperature in Celsius High | Only used for the Japanese version of this Channel. |
+| u8 | Five Day Forecast Day 6 Temperature in Celsius Low | Only used for the Japanese version of this Channel. |
+| u8 | Five Day Forecast Day 6 Temperature in Fahrenheit High | Only used for the Japanese version of this Channel. |
+| u8 | Five Day Forecast Day 6 Temperature in Fahrenheit Low | Only used for the Japanese version of this Channel. |
+| u8 | Five Day Forecast Day 6 Precipitation | Only used for the Japanese version of this Channel. |
+| u8 | Padding |  |
+| u16 | Five Day Forecast Day 7 | Only used for the Japanese version of this Channel. |
+| u8 | Five Day Forecast Day 7 Temperature in Celsius High | Only used for the Japanese version of this Channel. |
+| u8 | Five Day Forecast Day 7 Temperature in Celsius Low | Only used for the Japanese version of this Channel. |
+| u8 | Five Day Forecast Day 7 Temperature in Fahrenheit High | Only used for the Japanese version of this Channel. |
+| u8 | Five Day Forecast Day 7 Temperature in Fahrenheit Low | Only used for the Japanese version of this Channel. |
+| u8 | Five Day Forecast Day 7 Precipitation | Only used for the Japanese version of this Channel. |
+| u8 | Padding |  |
 
-<tr>
-<th scope="col"> Data Type
-</th>
-<th scope="col"> Name
-</th>
-<th scope="col"> Notes
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Country Code
-</th>
-<th> See <a href="/index.php/Country_Codes" title="Country Codes">Country Codes</a> for a list of country codes.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Region Code
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Location Code
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Local Timestamp
-</th>
-<th> Timestamp is minutes since 2000.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Global Timestamp
-</th>
-<th> Timestamp is minutes since 2000.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Padding
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Today Forecast
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Today 6 Hour Forecast (12 am to 6 am)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Today 6 Hour Forecast (6 am to 12 pm)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Today 6 Hour Forecast (12 pm to 6 pm)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Today 6 Hour Forecast (6 pm to 12 am)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today High Temperature in Celsius
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today High Temperature in Celsius Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today Low Temperature in Celsius
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today Low Temperature in Celsius Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today High Temperature in Fahrenheit
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today High Temperature in Fahrenheit Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today Low Temperature in Fahrenheit
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Today Low Temperature in Fahrenheit Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today 6 Hour Precipitation (12 am to 6 am)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today 6 Hour Precipitation (6 am to 12 pm)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today 6 Hour Precipitation (12 pm to 6 pm)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today 6 Hour Precipitation (6 pm to 12 am)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today Wind Direction
-</th>
-<th> See <a href="#Wind_Directions">#Wind Directions</a> for the values.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today Wind Speed in Kilometers per Hour
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Today Wind Speed in Miles Per Hour
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Unknown
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Unknown
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Unknown
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Tomorrow Forecast
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Tomorrow 6 Hour Forecast (12 am to 6 am)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Tomorrow 6 Hour Forecast (6 am to 12 pm)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Tomorrow 6 Hour Forecast (12 pm to 6 pm)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Tomorrow 6 Hour Forecast (6 pm to 12 am)
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow High Temperature in Celsius
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow High Temperature in Celsius Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow Low Temperature in Celsius
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow Low Temperature in Celsius Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow High Temperature in Fahrenheit
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow High Temperature in Fahrenheit Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow Low Temperature in Fahrenheit
-</th>
-<th>
-</th></tr>
-<tr>
-<th> s8
-</th>
-<th> Tomorrow Low Temperature in Fahrenheit Difference
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Tomorrow 6 Hour Precipitation (12 am to 6 am)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Tomorrow 6 Hour Precipitation (6 am to 12 pm)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Tomorrow 6 Hour Precipitation (12 pm to 6 pm)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Tomorrow 6 Hour Precipitation (6 pm to 12 am)
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Tomorrow Wind Direction
-</th>
-<th> See <a href="#Wind_Directions">#Wind Directions</a> for the values.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Tomorrow Wind Speed in Kilometers per Hour
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> UV Index
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Laundry Index
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Pollen Count
-</th>
-<th> Only used for the Japanese version of this Channel.
-</th></tr></table>
-<h3>Weather Condition Codes Table</h3>
-<table class="wikitable">
+## Wind Directions
+| Number | Value |
+:-----:|:-----:
+| 0      | None  |
+| 1      | NNE   |
+| 2      | NE    |
+| 3      | ENE   |
+| 4      | E     |
+| 5      | ESE   |
+| 6      | SE    |
+| 7      | SSE   |
+| 8      | S     |
+| 9      | SSW   |
+| 10     | SW    |
+| 11     | WSW   |
+| 12     | W     |
+| 13     | WNW   |
+| 14     | NW    |
+| 15     | NNW   |
+| 16     | N     |
 
-<tr>
-<th scope="col"> Data Type
-</th>
-<th scope="col"> Name
-</th>
-<th scope="col"> Notes
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Weather Icon Code 1
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Weather Icon Code 2
-</th>
-<th> See <a href="#Weather_Icons">#Weather Icons</a> for the icons.
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Weather Text Offset
-</th>
-<th>
-</th></tr></table>
-<h4>Weather Icons</h4>
-<h5>Japan</h5>
-<table class="wikitable">
+## Short Forecast Table
+| Data Type | Name | Notes |
+:-----:|:-----:|:-----:
+| u8 | Country Code | See Country Codes for a list of country codes. |
+| u8 | Region Code |  |
+| u8 | Location Code |  |
+| u32 | Local Timestamp | Timestamp is minutes since 2000. |
+| u32 | Global Timestamp | Timestamp is minutes since 2000. |
+| u32 | Padding |  |
+| u16 | Today Forecast |  |
+| u16 | Today 6 Hour Forecast (12 am to 6 am) |  |
+| u16 | Today 6 Hour Forecast (6 am to 12 pm) |  |
+| u16 | Today 6 Hour Forecast (12 pm to 6 pm) |  |
+| u16 | Today 6 Hour Forecast (6 pm to 12 am) |  |
+| s8 | Today High Temperature in Celsius |  |
+| s8 | Today High Temperature in Celsius Difference | Only used for the Japanese version of this Channel. |
+| s8 | Today Low Temperature in Celsius |  |
+| s8 | Today Low Temperature in Celsius Difference | Only used for the Japanese version of this Channel. |
+| s8 | Today High Temperature in Fahrenheit |  |
+| s8 | Today High Temperature in Fahrenheit Difference | Only used for the Japanese version of this Channel. |
+| s8 | Today Low Temperature in Fahrenheit |  |
+| s8 | Today Low Temperature in Fahrenheit Difference | Only used for the Japanese version of this Channel. |
+| u8 | Today 6 Hour Precipitation (12 am to 6 am) | Only used for the Japanese version of this Channel. |
+| u8 | Today 6 Hour Precipitation (6 am to 12 pm) | Only used for the Japanese version of this Channel. |
+| u8 | Today 6 Hour Precipitation (12 pm to 6 pm) | Only used for the Japanese version of this Channel. |
+| u8 | Today 6 Hour Precipitation (6 pm to 12 am) | Only used for the Japanese version of this Channel. |
+| u8 | Today Wind Direction | See #Wind Directions for the values. |
+| u8 | Today Wind Speed in Kilometers per Hour |  |
+| u8 | Today Wind Speed in Miles Per Hour |  |
+| u8 | Unknown |  |
+| u8 | Unknown |  |
+| u8 | Unknown |  |
+| u16 | Tomorrow Forecast |  |
+| u16 | Tomorrow 6 Hour Forecast (12 am to 6 am) |  |
+| u16 | Tomorrow 6 Hour Forecast (6 am to 12 pm) |  |
+| u16 | Tomorrow 6 Hour Forecast (12 pm to 6 pm) |  |
+| u16 | Tomorrow 6 Hour Forecast (6 pm to 12 am) |  |
+| s8 | Tomorrow High Temperature in Celsius |  |
+| s8 | Tomorrow High Temperature in Celsius Difference | Only used for the Japanese version of this Channel. |
+| s8 | Tomorrow Low Temperature in Celsius |  |
+| s8 | Tomorrow Low Temperature in Celsius Difference | Only used for the Japanese version of this Channel. |
+| s8 | Tomorrow High Temperature in Fahrenheit |  |
+| s8 | Tomorrow High Temperature in Fahrenheit Difference | Only used for the Japanese version of this Channel. |
+| s8 | Tomorrow Low Temperature in Fahrenheit |  |
+| s8 | Tomorrow Low Temperature in Fahrenheit Difference | Only used for the Japanese version of this Channel. |
+| u8 | Tomorrow 6 Hour Precipitation (12 am to 6 am) | Only used for the Japanese version of this Channel. |
+| u8 | Tomorrow 6 Hour Precipitation (6 am to 12 pm) | Only used for the Japanese version of this Channel. |
+| u8 | Tomorrow 6 Hour Precipitation (12 pm to 6 pm) | Only used for the Japanese version of this Channel. |
+| u8 | Tomorrow 6 Hour Precipitation (6 pm to 12 am) | Only used for the Japanese version of this Channel. |
+| u8 | Tomorrow Wind Direction | See #Wind Directions for the values. |
+| u8 | Tomorrow Wind Speed in Kilometers per Hour |  |
+| u8 | UV Index |  |
+| u8 | Laundry Index | Only used for the Japanese version of this Channel. |
+| u8 | Pollen Count | Only used for the Japanese version of this Channel. |
 
-<tr>
-<th colspan="2"> Day
-</th></tr>
-<tr>
-<th> Code
-</th>
-<th> Icon
-</th></tr>
-<tr>
-<th> 0001
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0001.png" />
-</th>
-<th> 8001
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8001.png" />
-</th></tr>
-<tr>
-<th> 0002
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0002.png" />
-</th>
-<th> 8002
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8002.png" />
-</th></tr>
-<tr>
-<th> 0003
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0003.png" />
-</th>
-<th> 8003
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8003.png" />
-</th></tr>
-<tr>
-<th> 0004
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0004.png" />
-</th>
-<th> 8004
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8004.png" />
-</th></tr>
-<tr>
-<th> 0005
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0005.png" />
-</th>
-<th> 8005
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8005.png" />
-</th></tr>
-<tr>
-<th> 0006
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0006.png" />
-</th>
-<th> 8006
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8006.png" />
-</th></tr>
-<tr>
-<th> 0007
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0007.png" />
-</th>
-<th> 8007
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8007.png" />
-</th></tr>
-<tr>
-<th> 0008
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0008.png" />
-</th>
-<th> 8008
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8008.png" />
-</th></tr>
-<tr>
-<th> 0009
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0009.png" />
-</th>
-<th> 8009
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8009.png" />
-</th></tr>
-<tr>
-<th> 000A
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/000A.png" />
-</th>
-<th> 800A
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/000A.png" />
-</th></tr>
-<tr>
-<th> 000B
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/000B.png" />
-</th>
-<th> 800B
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/800B.png" />
-</th></tr>
-<tr>
-<th> 000C
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/000C.png" />
-</th>
-<th> 800C
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/000C.png" />
-</th></tr>
-<tr>
-<th> 000D
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/000D.png" />
-</th>
-<th> 800D
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/000D.png" />
-</th></tr>
-<tr>
-<th> 000E
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/000E.png" />
-</th>
-<th> 800E
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/000E.png" />
-</th></tr>
-<tr>
-<th> 000F
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/000F.png" />
-</th>
-<th> 800F
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/800F.png" />
-</th></tr>
-<tr>
-<th> 0010
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0010.png" />
-</th>
-<th> 8010
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0010.png" />
-</th></tr>
-<tr>
-<th> 0011
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0011.png" />
-</th>
-<th> 8011
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0011.png" />
-</th></tr>
-<tr>
-<th> 0012
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0012.png" />
-</th>
-<th> 8012
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0012.png" />
-</th></tr>
-<tr>
-<th> 0013
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0013.png" />
-</th>
-<th> 80133
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0013.png" />
-</th></tr>
-<tr>
-<th> 0014
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0014.png" />
-</th>
-<th> 8014
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8014.png" />
-</th></tr>
-<tr>
-<th> 0015
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0015.png" />
-</th>
-<th> 8015
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0015.png" />
-</th></tr>
-<tr>
-<th> 0016
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0016.png" />
-</th>
-<th> 8016
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0016.png" />
-</th></tr>
-<tr>
-<th> 0017
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0017.png" />
-</th>
-<th> 8017
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8017.png" />
-</th></tr>
-<tr>
-<th> 0018
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0018.png" />
-</th>
-<th> 8018
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0018.png" />
-</th></tr>
-<tr>
-<th> 0019
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0019.png" />
-</th>
-<th> 8019
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0019.png" />
-</th></tr>
-<tr>
-<th> 001A
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/001A.png" />
-</th>
-<th> 801A
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/001A.png" />
-</th></tr>
-<tr>
-<th> 001B
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/001B.png" />
-</th>
-<th> 801B
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/801B.png" />
-</th></tr>
-<tr>
-<th> 001C
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/001C.png" />
-</th>
-<th> 801C
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/001C.png" />
-</th></tr>
-<tr>
-<th> 001D
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/001D.png" />
-</th>
-<th> 801D
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/801D.png" />
-</th></tr>
-<tr>
-<th> 001E
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/001E.png" />
-</th>
-<th> 801E
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/001E.png" />
-</th></tr>
-<tr>
-<th> 001F
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/001F.png" />
-</th>
-<th> 801F
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/001F.png" />
-</th></tr>
-<tr>
-<th> 0020
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0020.png" />
-</th>
-<th> 8020
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0020.png" />
-</th></tr>
-<tr>
-<th> 0021
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0021.png" />
-</th>
-<th> 8021
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0021.png" />
-</th></tr></table>
-<h5>International</h5>
-<table class="wikitable">
+## Weather Condition Codes Table
 
-<tr>
-<th colspan="2"> Day
-</th>
-<th colspan="2"> Night
-</th></tr>
-<tr>
-<th> Code
-</th>
-<th> Icon
-</th>
-<th> Code
-</th>
-<th> Icon
-</th></tr>
-<tr>
-<th> 0065
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0065.png" />
-</th>
-<th> 8065
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8065.png" />
-</th></tr>
-<tr>
-<th> 0066
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0066.png" />
-</th>
-<th> 8066
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8066.png" />
-</th></tr>
-<tr>
-<th> 0067
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0067.png" />
-</th>
-<th> 8067
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8067.png" />
-</th></tr>
-<tr>
-<th> 0068
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0068.png" />
-</th>
-<th> 8068
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8068.png" />
-</th></tr>
-<tr>
-<th> 0069
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0069.png" />
-</th>
-<th> 8069
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8069.png" />
-</th></tr>
-<tr>
-<th> 006A
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/006A.png" />
-</th>
-<th> 806A
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/006A.png" />
-</th></tr>
-<tr>
-<th> 006B
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/006B.png" />
-</th>
-<th> 806B
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/806B.png" />
-</th></tr>
-<tr>
-<th> 006C
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/006C.png" />
-</th>
-<th> 806C
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/006C.png" />
-</th></tr>
-<tr>
-<th> 006D
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/006D.png" />
-</th>
-<th> 806D
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/006D.png" />
-</th></tr>
-<tr>
-<th> 006E
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/006E.png" />
-</th>
-<th> 806E
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/006E.png" />
-</th></tr>
-<tr>
-<th> 006F
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/006F.png" />
-</th>
-<th> 806F
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/006F.png" />
-</th></tr>
-<tr>
-<th> 0070
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0070.png" />
-</th>
-<th> 8070
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8070.png" />
-</th></tr>
-<tr>
-<th> 0071
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0071.png" />
-</th>
-<th> 8071
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0071.png" />
-</th></tr>
-<tr>
-<th> 0072
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0072.png" />
-</th>
-<th> 8072
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0072.png" />
-</th></tr>
-<tr>
-<th> 0073
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0073.png" />
-</th>
-<th> 8073
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0073.png" />
-</th></tr>
-<tr>
-<th> 0074
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0074.png" />
-</th>
-<th> 8074
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0074.png" />
-</th></tr>
-<tr>
-<th> 0075
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0075.png" />
-</th>
-<th> 8075
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/8075.png" />
-</th></tr>
-<tr>
-<th> 0076
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0076.png" />
-</th>
-<th> 8076
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0076.png" />
-</th></tr>
-<tr>
-<th> 0077
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0077.png" />
-</th>
-<th> 8077
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0077.png" />
-</th></tr>
-<tr>
-<th> 0078
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0078.png" />
-</th>
-<th> 8078
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0078.png" />
-</th></tr>
-<tr>
-<th> 0079
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0079.png" />
-</th>
-<th> 8079
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/0079.png" />
-</th></tr>
-<tr>
-<th> 007A
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/007A.png" />
-</th>
-<th> 807A
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/007A.png" />
-</th></tr>
-<tr>
-<th> 007B
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/007B.png" />
-</th>
-<th> 807B
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/007B.png" />
-</th></tr>
-<tr>
-<th> 007C
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/007C.png" />
-</th>
-<th> 807C
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/007C.png" />
-</th></tr>
-<tr>
-<th> 007D
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/007D.png" />
-</th>
-</th>
-<th> 807D
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/007D.png" />
-</th></tr>
-<tr>
-<th> 007E
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/007E.png" />
-</th>
-<th> 807E
-</th>
-<th> <img src="https://rc24.xyz/images/forecast_images/007E.png" />
-</th></tr></table>
-<h3>UV Index Table</h3>
-<table class="wikitable">
+| Data Type | Name | Notes |
+:-----:|:-----:|:-----:
+| u16 | Weather Icon Code 1 |  |  |
+| u16 | Weather Icon Code 2 | See #Weather Icons for the icons. |  |
+| u32 | Weather Text Offset |  |  |
 
-<tr>
-<th scope="col"> Data Type
-</th>
-<th scope="col"> Name
-</th>
-<th scope="col"> Notes
-</th></tr>
-<tr>
-<th> u32 (little endian)
-</th>
-<th> UV Index Code
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> UV Index Text Offset
-</th>
-<th>
-</th></tr></table>
-<h3>Laundry Index Table</h3>
-<table class="wikitable">
+### Japan
 
-<tr>
-<th scope="col"> Data Type
-</th>
-<th scope="col"> Name
-</th>
-<th scope="col"> Notes
-</th></tr>
-<tr>
-<th> u32 (little endian)
-</th>
-<th> Laundry Index Code
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Laundry Index Text Offset
-</th>
-<th>
-</th></tr></table>
-<h3>Pollen Count Table</h3>
-<table class="wikitable">
+| Code | Icon | Code | Icon |
+:-----:|:-----:|:-----:|:-----:
+| 0001 | ![](https://rc24.xyz/images/forecast_images/0001.png) | 8001 | ![](https://rc24.xyz/images/forecast_images/8001.png) |
+| 0002 | ![](https://rc24.xyz/images/forecast_images/0002.png) | 8002 | ![](https://rc24.xyz/images/forecast_images/8002.png) |
+| 0003 | ![](https://rc24.xyz/images/forecast_images/0003.png) | 8003 | ![](https://rc24.xyz/images/forecast_images/8003.png) |
+| 0004 | ![](https://rc24.xyz/images/forecast_images/0004.png) | 8004 | ![](https://rc24.xyz/images/forecast_images/8004.png) |
+| 0005 | ![](https://rc24.xyz/images/forecast_images/0005.png) | 8005 | ![](https://rc24.xyz/images/forecast_images/8005.png) |
+| 0006 | ![](https://rc24.xyz/images/forecast_images/0006.png) | 8006 | ![](https://rc24.xyz/images/forecast_images/8006.png) |
+| 0007 | ![](https://rc24.xyz/images/forecast_images/0007.png) | 8007 | ![](https://rc24.xyz/images/forecast_images/8007.png) |
+| 0008 | ![](https://rc24.xyz/images/forecast_images/0008.png) | 8008 | ![](https://rc24.xyz/images/forecast_images/8008.png) |
+| 0009 | ![](https://rc24.xyz/images/forecast_images/0009.png) | 8009 | ![](https://rc24.xyz/images/forecast_images/8009.png) |
+| 000A | ![](https://rc24.xyz/images/forecast_images/000A.png) | 800A | ![](https://rc24.xyz/images/forecast_images/000A.png) |
+| 000B | ![](https://rc24.xyz/images/forecast_images/000B.png) | 800B | ![](https://rc24.xyz/images/forecast_images/800B.png) |
+| 000C | ![](https://rc24.xyz/images/forecast_images/000C.png) | 800C | ![](https://rc24.xyz/images/forecast_images/000C.png) |
+| 000D | ![](https://rc24.xyz/images/forecast_images/000D.png) | 800D | ![](https://rc24.xyz/images/forecast_images/000D.png) |
+| 000E | ![](https://rc24.xyz/images/forecast_images/000E.png) | 800E | ![](https://rc24.xyz/images/forecast_images/000E.png) |
+| 000F | ![](https://rc24.xyz/images/forecast_images/000F.png) | 800F | ![](https://rc24.xyz/images/forecast_images/800F.png) |
+| 0010 | ![](https://rc24.xyz/images/forecast_images/0010.png) | 8010 | ![](https://rc24.xyz/images/forecast_images/0010.png) |
+| 0011 | ![](https://rc24.xyz/images/forecast_images/0011.png) | 8011 | ![](https://rc24.xyz/images/forecast_images/0011.png) |
+| 0012 | ![](https://rc24.xyz/images/forecast_images/0012.png) | 8012 | ![](https://rc24.xyz/images/forecast_images/0012.png) |
+| 0013 | ![](https://rc24.xyz/images/forecast_images/0013.png) | 80133 | ![](https://rc24.xyz/images/forecast_images/0013.png) |
+| 0014 | ![](https://rc24.xyz/images/forecast_images/0014.png) | 8014 | ![](https://rc24.xyz/images/forecast_images/8014.png) |
+| 0015 | ![](https://rc24.xyz/images/forecast_images/0015.png) | 8015 | ![](https://rc24.xyz/images/forecast_images/0015.png) |
+| 0016 | ![](https://rc24.xyz/images/forecast_images/0016.png) | 8016 | ![](https://rc24.xyz/images/forecast_images/0016.png) |
+| 0017 | ![](https://rc24.xyz/images/forecast_images/0017.png) | 8017 | ![](https://rc24.xyz/images/forecast_images/8017.png) |
+| 0018 | ![](https://rc24.xyz/images/forecast_images/0018.png) | 8018 | ![](https://rc24.xyz/images/forecast_images/0018.png) |
+| 0019 | ![](https://rc24.xyz/images/forecast_images/0019.png) | 8019 | ![](https://rc24.xyz/images/forecast_images/0019.png) |
+| 001A | ![](https://rc24.xyz/images/forecast_images/001A.png) | 801A | ![](https://rc24.xyz/images/forecast_images/001A.png) |
+| 001B | ![](https://rc24.xyz/images/forecast_images/001B.png) | 801B | ![](https://rc24.xyz/images/forecast_images/801B.png) |
+| 001C | ![](https://rc24.xyz/images/forecast_images/001C.png) | 801C | ![](https://rc24.xyz/images/forecast_images/001C.png) |
+| 001D | ![](https://rc24.xyz/images/forecast_images/001D.png) | 801D | ![](https://rc24.xyz/images/forecast_images/801D.png) |
+| 001E | ![](https://rc24.xyz/images/forecast_images/001E.png) | 801E | ![](https://rc24.xyz/images/forecast_images/001E.png) |
+| 001F | ![](https://rc24.xyz/images/forecast_images/001F.png) | 801F | ![](https://rc24.xyz/images/forecast_images/001F.png) |
+| 0020 | ![](https://rc24.xyz/images/forecast_images/0020.png) | 8020 | ![](https://rc24.xyz/images/forecast_images/0020.png) |
+| 0021 | ![](https://rc24.xyz/images/forecast_images/0021.png) | 8021 | ![](https://rc24.xyz/images/forecast_images/0021.png) |
 
-<tr>
-<th scope="col"> Data Type
-</th>
-<th scope="col"> Name
-</th>
-<th scope="col"> Notes
-</th></tr>
-<tr>
-<th> u32 (little endian)
-</th>
-<th> Pollen Count Code
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Pollen Count Text Offset
-</th>
-<th>
-</th></tr></table>
-<h3>Location Table</h3>
-<table class="wikitable">
+### International
 
-<tr>
-<th scope="col"> Data Type
-</th>
-<th scope="col"> Name
-</th>
-<th scope="col"> Notes
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Country Code
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Region Code
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Location Code
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> City Text Offset
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Region Text Offset
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u32
-</th>
-<th> Country Text Offset
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Latitude Coordinates
-</th>
-<th> Coordinates work by taking normal longitude or latitude and then taking the degrees of a full circle (360) and dividing it by 65536 (Maximum value an unsigned 16 bit integer can store). This will give you about 0.0055. Now, take 65536 (Maximum value an unsigned 16 bit integer can store), subtract the longitude or latitude divided by 0.0055 and then you have the coordinates the Globe uses.
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Longitude Coordinates
-</th>
-<th> Coordinates work by taking normal longitude or latitude and then taking the degrees of a full circle (360) and dividing it by 65536 (Maximum value an unsigned 16 bit integer can store). This will give you about 0.0055. Now, take 65536 (Maximum value an unsigned 16 bit integer can store), subtract the longitude or latitude divided by 0.0055 and then you have the coordinates the Globe uses.
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Location Zoom 1
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u8
-</th>
-<th> Location Zoom 2
-</th>
-<th>
-</th></tr>
-<tr>
-<th> u16
-</th>
-<th> Unknown
-</th>
-<th>
-</th></tr></table>
+| Code | Icon | Code | Icon |
+:-----:|:-----:|:-----:|:-----:
+| 0065 | ![](https://rc24.xyz/images/forecast_images/0065.png) | 8065 | ![](https://rc24.xyz/images/forecast_images/8065.png) |
+| 0066 | ![](https://rc24.xyz/images/forecast_images/0066.png) | 8066 | ![](https://rc24.xyz/images/forecast_images/8066.png) |
+| 0067 | ![](https://rc24.xyz/images/forecast_images/0067.png) | 8067 | ![](https://rc24.xyz/images/forecast_images/8067.png) |
+| 0068 | ![](https://rc24.xyz/images/forecast_images/0068.png) | 8068 | ![](https://rc24.xyz/images/forecast_images/8068.png) |
+| 0069 | ![](https://rc24.xyz/images/forecast_images/0069.png) | 8069 | ![](https://rc24.xyz/images/forecast_images/8069.png) |
+| 006A | ![](https://rc24.xyz/images/forecast_images/006A.png) | 806A | ![](https://rc24.xyz/images/forecast_images/006A.png) |
+| 006B | ![](https://rc24.xyz/images/forecast_images/006B.png) | 806B | ![](https://rc24.xyz/images/forecast_images/806B.png) |
+| 006C | ![](https://rc24.xyz/images/forecast_images/006C.png) | 806C | ![](https://rc24.xyz/images/forecast_images/006C.png) |
+| 006D | ![](https://rc24.xyz/images/forecast_images/006D.png) | 806D | ![](https://rc24.xyz/images/forecast_images/006D.png) |
+| 006E | ![](https://rc24.xyz/images/forecast_images/006E.png) | 806E | ![](https://rc24.xyz/images/forecast_images/006E.png) |
+| 006F | ![](https://rc24.xyz/images/forecast_images/006F.png) | 806F | ![](https://rc24.xyz/images/forecast_images/006F.png) |
+| 0070 | ![](https://rc24.xyz/images/forecast_images/0070.png) | 8070 | ![](https://rc24.xyz/images/forecast_images/8070.png) |
+| 0071 | ![](https://rc24.xyz/images/forecast_images/0071.png) | 8071 | ![](https://rc24.xyz/images/forecast_images/0071.png) |
+| 0072 | ![](https://rc24.xyz/images/forecast_images/0072.png) | 8072 | ![](https://rc24.xyz/images/forecast_images/0072.png) |
+| 0073 | ![](https://rc24.xyz/images/forecast_images/0073.png) | 8073 | ![](https://rc24.xyz/images/forecast_images/0073.png) |
+| 0074 | ![](https://rc24.xyz/images/forecast_images/0074.png) | 8074 | ![](https://rc24.xyz/images/forecast_images/0074.png) |
+| 0075 | ![](https://rc24.xyz/images/forecast_images/0075.png) | 8075 | ![](https://rc24.xyz/images/forecast_images/8075.png) |
+| 0076 | ![](https://rc24.xyz/images/forecast_images/0076.png) | 8076 | ![](https://rc24.xyz/images/forecast_images/0076.png) |
+| 0077 | ![](https://rc24.xyz/images/forecast_images/0077.png) | 8077 | ![](https://rc24.xyz/images/forecast_images/0077.png) |
+| 0078 | ![](https://rc24.xyz/images/forecast_images/0078.png) | 8078 | ![](https://rc24.xyz/images/forecast_images/0078.png) |
+| 0079 | ![](https://rc24.xyz/images/forecast_images/0079.png) | 8079 | ![](https://rc24.xyz/images/forecast_images/0079.png) |
+| 007A | ![](https://rc24.xyz/images/forecast_images/007A.png) | 807A | ![](https://rc24.xyz/images/forecast_images/007A.png) |
+| 007B | ![](https://rc24.xyz/images/forecast_images/007B.png) | 807B | ![](https://rc24.xyz/images/forecast_images/007B.png) |
+| 007C | ![](https://rc24.xyz/images/forecast_images/007C.png) | 807C | ![](https://rc24.xyz/images/forecast_images/007C.png) |
+| 007D | ![](https://rc24.xyz/images/forecast_images/007D.png) | 807D | ![](https://rc24.xyz/images/forecast_images/007D.png) |
+| 007E | ![](https://rc24.xyz/images/forecast_images/007E.png) | 807E | ![](https://rc24.xyz/images/forecast_images/007E.png) |
+
+### UV Index Table
+
+| Data Type | Name | Notes |
+:-----:|:-----:|:-----:
+| u32 (little endian) | UV Index Code |  |
+| u32 | UV Index Text Offset |  |
+
+### Laundry Index Table
+
+| Data Type | Name | Notes |
+:-----:|:-----:|:-----:
+| u32 (little endian) | Laundry Index Code |  |
+| u32 | Laundry Index Text Offset |  |
+
+### Pollen Count Table
+
+| Data Type | Name | Notes |
+:-----:|:-----:|:-----:
+| u32 (little endian) | Pollen Count Code |  |
+| u32 | Pollen Count Text Offset |  |
+
+### Location Table
+
+| Data Type | Name | Notes |
+:-----:|:-----:|:-----:
+| u8 | Country Code |  |  |  |
+| u8 | Region Code |  |  |  |
+| u16 | Location Code |  |  |  |
+| u32 | City Text Offset |  |  |  |
+| u32 | Region Text Offset |  |  |  |
+| u32 | Country Text Offset |  |  |  |
+| u16 | Latitude Coordinates | Coordinates work by taking normal longitude or latitude and then taking the degrees of a full circle (360) and dividing it by 65536 (Maximum value an unsigned 16 bit integer can store). This will give you about 0.0055. Now take 65536 (Maximum value an unsigned 16 bit integer can store) subtract the longitude or latitude divided by 0.0055 and then you have the coordinates the Globe uses. |
+| u16 | Longitude Coordinates | Coordinates work by taking normal longitude or latitude and then taking the degrees of a full circle (360) and dividing it by 65536 (Maximum value an unsigned 16 bit integer can store). This will give you about 0.0055. Now take 65536 (Maximum value an unsigned 16 bit integer can store) subtract the longitude or latitude divided by 0.0055 and then you have the coordinates the Globe uses. |
+| u8 | Location Zoom 1 |  |  |  |
+| u8 | Location Zoom 2 |  |  |  |
+| u16 | Unknown |  |  |  |
