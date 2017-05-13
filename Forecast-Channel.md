@@ -3,7 +3,7 @@
 ### Header
 | Data Type | Name | Notes |
 :-----:|:-----:|:-----:
-| u32 | Version | This seems to always be 0. |
+| u32 | Version | Always 0. |
 | u32 | File Size |  |
 | u32 | CRC32 |  |
 | u32 | Opening Timestamp | Timestamp is minutes since 2000. |
