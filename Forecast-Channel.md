@@ -1,6 +1,6 @@
-## Forecast.bin
+# Forecast.bin
 
-### Header
+## Header
 | Data Type | Name | Notes |
 :-----:|:-----:|:-----:
 | u32 | Version | Always 0. |
@@ -29,7 +29,7 @@
 | u32 | Location Entry Number | See [Location Table](#location-table) for the file structure. |
 | u32 | Location Table Offset |  |
 
-### Long Forecast Table
+## Long Forecast Table
 | Data Type | Name | Notes |
 :-----:|:-----:|:-----:
 | u8 | Country Code | See [[Country Codes]] for a list of country codes. |
@@ -131,7 +131,7 @@
 | u8 | Five Day Forecast Day 7 Precipitation | Only used for the Japanese version of this Channel. |
 | u8 | Padding |  |
 
-### Short Forecast Table
+## Short Forecast Table
 | Data Type | Name | Notes |
 :-----:|:-----:|:-----:
 | u8 | Country Code | See Country Codes for a list of country codes. |
@@ -186,7 +186,7 @@
 | u8 | Laundry Index | Only used for the Japanese version of this Channel. |
 | u8 | Pollen Count | Only used for the Japanese version of this Channel. |
 
-### Weather Condition Codes Table
+## Weather Condition Codes Table
 
 | Data Type | Name | Notes |
 :-----:|:-----:|:-----:
@@ -194,28 +194,28 @@
 | u16 | Weather Icon Code 2 | See [[Weather Icons]] for the icons. |  |
 | u32 | Weather Text Offset |  |  |
 
-### UV Index Table
+## UV Index Table
 
 | Data Type | Name | Notes |
 :-----:|:-----:|:-----:
 | u32 (little endian) | UV Index Code |  |
 | u32 | UV Index Text Offset |  |
 
-### Laundry Index Table
+## Laundry Index Table
 
 | Data Type | Name | Notes |
 :-----:|:-----:|:-----:
 | u32 (little endian) | Laundry Index Code |  |
 | u32 | Laundry Index Text Offset |  |
 
-### Pollen Count Table
+## Pollen Count Table
 
 | Data Type | Name | Notes |
 :-----:|:-----:|:-----:
 | u32 (little endian) | Pollen Count Code |  |
 | u32 | Pollen Count Text Offset |  |
 
-### Location Table
+## Location Table
 
 | Data Type | Name | Notes |
 :-----:|:-----:|:-----:
