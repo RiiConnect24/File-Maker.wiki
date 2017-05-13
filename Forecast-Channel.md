@@ -1,4 +1,6 @@
-## Header
+## Forecast.bin
+
+### Header
 | Data Type | Name | Notes |
 :-----:|:-----:|:-----:
 | u32 | Version | This seems to always be 0. |
@@ -27,7 +29,7 @@
 | u32 | Location Entry Number | See #Location Table for the file structure. |
 | u32 | Location Table Offset |  |
 
-## Long Forecast Table
+### Long Forecast Table
 | Data Type | Name | Notes |
 :-----:|:-----:|:-----:
 | u8 | Country Code | See Country Codes for a list of country codes. |
@@ -129,7 +131,7 @@
 | u8 | Five Day Forecast Day 7 Precipitation | Only used for the Japanese version of this Channel. |
 | u8 | Padding |  |
 
-## Wind Directions
+### Wind Directions
 | Number | Value |
 :-----:|:-----:
 | 0      | None  |
@@ -150,7 +152,7 @@
 | 15     | NNW   |
 | 16     | N     |
 
-## Short Forecast Table
+### Short Forecast Table
 | Data Type | Name | Notes |
 :-----:|:-----:|:-----:
 | u8 | Country Code | See Country Codes for a list of country codes. |
@@ -205,7 +207,7 @@
 | u8 | Laundry Index | Only used for the Japanese version of this Channel. |
 | u8 | Pollen Count | Only used for the Japanese version of this Channel. |
 
-## Weather Condition Codes Table
+### Weather Condition Codes Table
 
 | Data Type | Name | Notes |
 :-----:|:-----:|:-----:
@@ -213,7 +215,7 @@
 | u16 | Weather Icon Code 2 | See #Weather Icons for the icons. |  |
 | u32 | Weather Text Offset |  |  |
 
-### Japan
+#### Japan
 
 | Code | Icon | Code | Icon |
 :-----:|:-----:|:-----:|:-----:
@@ -251,7 +253,7 @@
 | 0020 | ![](https://rc24.xyz/images/forecast_images/0020.png) | 8020 | ![](https://rc24.xyz/images/forecast_images/0020.png) |
 | 0021 | ![](https://rc24.xyz/images/forecast_images/0021.png) | 8021 | ![](https://rc24.xyz/images/forecast_images/0021.png) |
 
-### International
+#### International
 
 | Code | Icon | Code | Icon |
 :-----:|:-----:|:-----:|:-----:
