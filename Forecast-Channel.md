@@ -55,7 +55,7 @@
 | u8 | Today 6 Hour Precipitation (6 am to 12 pm) | Only used for the Japanese version of this Channel. |
 | u8 | Today 6 Hour Precipitation (12 pm to 6 pm) | Only used for the Japanese version of this Channel. |
 | u8 | Today 6 Hour Precipitation (6 pm to 12 am) | Only used for the Japanese version of this Channel. |
-| u8 | Today Wind Direction | See #Wind Directions for the values. |
+| u8 | Today Wind Direction | See [[Wind Directions]] for the values. |
 | u8 | Today Wind Speed in Kilometers per Hour |  |
 | u8 | Today Wind Speed in Miles Per Hour |  |
 | u16 | Tomorrow Forecast |  |
@@ -230,3 +230,36 @@
 | u8 | Location Zoom 1 |  |  |  |
 | u8 | Location Zoom 2 |  |  |  |
 | u16 | Unknown |  |  |  |
+
+# Short.bin
+
+## Header
+
+| Data Type | Name | Notes |
+:-----:|:-----:|:-----:
+| u32 | Version | Always 0. |
+| u32 | File Size |  |
+| u32 | CRC32 |  |
+| u32 (little endian) | Country Code | See [[Country Codes]] for a list of country codes. |
+| u8 | Language Code | See [[Language Codes]] for a list of language codes. |
+| u8 | Unknown |  |
+| u8 | Unknown |  |
+| u8 | Padding |  |
+| u32 | Current Forecast Entry Number | See [Current Forecast Table](#current-forecast-table) for the file structure. |
+| u32 | Current Forecast Table Offset |  |
+
+## Current Forecast Table
+
+| Data Type | Name | Notes |
+:-----:|:-----:|:-----:
+| u8 | Country Code | See [[Country Codes]] for a list of country codes. |
+| u8 | Region Code |  |
+| u8 | Location Code |  |
+| u16 | Current Forecast |  |
+| u8 | Unknown |  |
+| u8 | Current Temperature in Celsius |  |
+| u8 | Current Temperature in Fahrenheit |  |
+| u8 | Current Wind Direction | See [[Wind Directions]] for the values. |
+| u8 | Current Wind Speed in Kilometers per Hour |  |
+| u16 | Unknown |  |
+| u16 | Unknown |  |
