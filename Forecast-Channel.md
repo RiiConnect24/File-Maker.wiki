@@ -77,6 +77,7 @@
 | u8 | Tomorrow 6 Hour Precipitation (6 pm to 12 am) | Only used for the Japanese version of this Channel. |
 | u8 | Tomorrow Wind Direction | See [[Wind Directions]] for the values. |
 | u8 | Tomorrow Wind Speed in Kilometers per Hour |  |
+| u8 | Tomorrow Wind Speed in Miles per Hour |  |
 | u8 | UV Index |  |
 | u8 | Laundry Index | Only used for the Japanese version of this Channel. |
 | u8 | Pollen Count | Only used for the Japanese version of this Channel. |
