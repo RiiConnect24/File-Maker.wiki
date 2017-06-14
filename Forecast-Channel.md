@@ -140,7 +140,7 @@
 | u16 | Location Code |  |
 | u32 | Local Timestamp | Timestamp is minutes since 2000. |
 | u32 | Global Timestamp | Timestamp is minutes since 2000. |
-| u32 | Padding |  |
+| u32 | Unknown |  |
 | u16 | Today Forecast |  |
 | u16 | Today 6 Hour Forecast (12 am to 6 am) |  |
 | u16 | Today 6 Hour Forecast (6 am to 12 pm) |  |
