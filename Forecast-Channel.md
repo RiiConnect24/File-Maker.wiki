@@ -34,7 +34,7 @@
 :-----:|:-----:|:-----:
 | u8 | Country Code | See [[Country Codes]] for a list of country codes. |
 | u8 | Region Code |  |
-| u8 | Location Code |  |
+| u16 | Location Code |  |
 | u32 | Local Timestamp | Timestamp is minutes since 2000. |
 | u32 | Global Timestamp | Timestamp is minutes since 2000. |
 | u32 | Unknown |  |
@@ -83,52 +83,52 @@
 | u8 | Pollen Count | Only used for the Japanese version of this Channel. |
 | u8 | Padding |  |
 | u16 | Five Day Forecast Day 1 |  |
-| u8 | Five Day Forecast Day 1 Temperature in Celsius High |  |
-| u8 | Five Day Forecast Day 1 Temperature in Celsius Low |  |
-| u8 | Five Day Forecast Day 1 Temperature in Fahrenheit High |  |
-| u8 | Five Day Forecast Day 1 Temperature in Fahrenheit Low |  |
-| u8 | Five Day Forecast Day 1 Precipitation | Only used for the Japanese version of this Channel. |
+| s8 | Five Day Forecast Day 1 Temperature in Celsius High |  |
+| s8 | Five Day Forecast Day 1 Temperature in Celsius Low |  |
+| s8 | Five Day Forecast Day 1 Temperature in Fahrenheit High |  |
+| s8 | Five Day Forecast Day 1 Temperature in Fahrenheit Low |  |
+| s8 | Five Day Forecast Day 1 Precipitation | Only used for the Japanese version of this Channel. |
 | u8 | Padding |  |
 | u16 | Five Day Forecast Day 2 |  |
-| u8 | Five Day Forecast Day 2 Temperature in Celsius High |  |
-| u8 | Five Day Forecast Day 2 Temperature in Celsius Low |  |
-| u8 | Five Day Forecast Day 2 Temperature in Fahrenheit High |  |
-| u8 | Five Day Forecast Day 2 Temperature in Fahrenheit Low |  |
+| s8 | Five Day Forecast Day 2 Temperature in Celsius High |  |
+| s8 | Five Day Forecast Day 2 Temperature in Celsius Low |  |
+| s8 | Five Day Forecast Day 2 Temperature in Fahrenheit High |  |
+| s8 | Five Day Forecast Day 2 Temperature in Fahrenheit Low |  |
 | u8 | Five Day Forecast Day 2 Precipitation | Only used for the Japanese version of this Channel. |
 | u8 | Padding |  |
 | u16 | Five Day Forecast Day 3 |  |
-| u8 | Five Day Forecast Day 3 Temperature in Celsius High |  |
-| u8 | Five Day Forecast Day 3 Temperature in Celsius Low |  |
-| u8 | Five Day Forecast Day 3 Temperature in Fahrenheit High |  |
-| u8 | Five Day Forecast Day 3 Temperature in Fahrenheit Low |  |
+| s8 | Five Day Forecast Day 3 Temperature in Celsius High |  |
+| s8 | Five Day Forecast Day 3 Temperature in Celsius Low |  |
+| s8 | Five Day Forecast Day 3 Temperature in Fahrenheit High |  |
+| s8 | Five Day Forecast Day 3 Temperature in Fahrenheit Low |  |
 | u8 | Five Day Forecast Day 3 Precipitation | Only used for the Japanese version of this Channel. |
 | u8 | Padding |  |
 | u16 | Five Day Forecast Day 4 |  |
-| u8 | Five Day Forecast Day 4 Temperature in Celsius High |  |
-| u8 | Five Day Forecast Day 4 Temperature in Celsius Low |  |
-| u8 | Five Day Forecast Day 4 Temperature in Fahrenheit High |  |
-| u8 | Five Day Forecast Day 4 Temperature in Fahrenheit Low |  |
+| s8 | Five Day Forecast Day 4 Temperature in Celsius High |  |
+| s8 | Five Day Forecast Day 4 Temperature in Celsius Low |  |
+| s8 | Five Day Forecast Day 4 Temperature in Fahrenheit High |  |
+| s8 | Five Day Forecast Day 4 Temperature in Fahrenheit Low |  |
 | u8 | Five Day Forecast Day 4 Precipitation | Only used for the Japanese version of this Channel. |
 | u8 | Padding |  |
 | u16 | Five Day Forecast Day 5 |  |
-| u8 | Five Day Forecast Day 5 Temperature in Celsius High |  |
-| u8 | Five Day Forecast Day 5 Temperature in Celsius Low |  |
-| u8 | Five Day Forecast Day 5 Temperature in Fahrenheit High |  |
-| u8 | Five Day Forecast Day 5 Temperature in Fahrenheit Low |  |
+| s8 | Five Day Forecast Day 5 Temperature in Celsius High |  |
+| s8 | Five Day Forecast Day 5 Temperature in Celsius Low |  |
+| s8 | Five Day Forecast Day 5 Temperature in Fahrenheit High |  |
+| s8 | Five Day Forecast Day 5 Temperature in Fahrenheit Low |  |
 | u8 | Five Day Forecast Day 5 Precipitation | Only used for the Japanese version of this Channel. |
 | u8 | Padding |  |
 | u16 | Five Day Forecast Day 6 | Only used for the Japanese version of this Channel. |
-| u8 | Five Day Forecast Day 6 Temperature in Celsius High | Only used for the Japanese version of this Channel. |
-| u8 | Five Day Forecast Day 6 Temperature in Celsius Low | Only used for the Japanese version of this Channel. |
-| u8 | Five Day Forecast Day 6 Temperature in Fahrenheit High | Only used for the Japanese version of this Channel. |
-| u8 | Five Day Forecast Day 6 Temperature in Fahrenheit Low | Only used for the Japanese version of this Channel. |
+| s8 | Five Day Forecast Day 6 Temperature in Celsius High | Only used for the Japanese version of this Channel. |
+| s8 | Five Day Forecast Day 6 Temperature in Celsius Low | Only used for the Japanese version of this Channel. |
+| s8 | Five Day Forecast Day 6 Temperature in Fahrenheit High | Only used for the Japanese version of this Channel. |
+| s8 | Five Day Forecast Day 6 Temperature in Fahrenheit Low | Only used for the Japanese version of this Channel. |
 | u8 | Five Day Forecast Day 6 Precipitation | Only used for the Japanese version of this Channel. |
 | u8 | Padding |  |
 | u16 | Five Day Forecast Day 7 | Only used for the Japanese version of this Channel. |
-| u8 | Five Day Forecast Day 7 Temperature in Celsius High | Only used for the Japanese version of this Channel. |
-| u8 | Five Day Forecast Day 7 Temperature in Celsius Low | Only used for the Japanese version of this Channel. |
-| u8 | Five Day Forecast Day 7 Temperature in Fahrenheit High | Only used for the Japanese version of this Channel. |
-| u8 | Five Day Forecast Day 7 Temperature in Fahrenheit Low | Only used for the Japanese version of this Channel. |
+| s8 | Five Day Forecast Day 7 Temperature in Celsius High | Only used for the Japanese version of this Channel. |
+| s8 | Five Day Forecast Day 7 Temperature in Celsius Low | Only used for the Japanese version of this Channel. |
+| s8 | Five Day Forecast Day 7 Temperature in Fahrenheit High | Only used for the Japanese version of this Channel. |
+| s8 | Five Day Forecast Day 7 Temperature in Fahrenheit Low | Only used for the Japanese version of this Channel. |
 | u8 | Five Day Forecast Day 7 Precipitation | Only used for the Japanese version of this Channel. |
 | u8 | Padding |  |
 
@@ -137,7 +137,7 @@
 :-----:|:-----:|:-----:
 | u8 | Country Code | See Country Codes for a list of country codes. |
 | u8 | Region Code |  |
-| u8 | Location Code |  |
+| u16 | Location Code |  |
 | u32 | Local Timestamp | Timestamp is minutes since 2000. |
 | u32 | Global Timestamp | Timestamp is minutes since 2000. |
 | u32 | Padding |  |
