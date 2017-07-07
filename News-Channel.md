@@ -113,12 +113,12 @@ See [here](http://imgur.com/a/SRD4B)
 ## Pictures Table
 Data Type|Name|Notes
 :-----:|:-----:|:-----:
-u32 |Captions Size | 
-u32 |Captions Offset | 
-u32 |Pictures Size | 
-u32 |Pictures Offset | 
 u32 |Credits Size | 
 u32 |Credits Offset | 
+u32 |Pictures Size | 
+u32 |Pictures Offset | 
+u32 |Captions Size | 
+u32 |Captions Offset | 
 
 
 # Save Data
