@@ -2,7 +2,7 @@
 
 | Code | Icon | Code | Icon |
 :-----:|:-----:|:-----:|:-----:
-| 0001 | ![](http://rc24.xyz/images/forecast_images/0001.png) | 8001 | ![](https://rc24.xyz/images/forecast_images/8001.png) |
+| 0001 | ![](https://rc24.xyz/images/forecast_images/0001.png) | 8001 | ![](https://rc24.xyz/images/forecast_images/8001.png) |
 | 0002 | ![](https://rc24.xyz/images/forecast_images/0002.png) | 8002 | ![](https://rc24.xyz/images/forecast_images/8002.png) |
 | 0003 | ![](https://rc24.xyz/images/forecast_images/0003.png) | 8003 | ![](https://rc24.xyz/images/forecast_images/8003.png) |
 | 0004 | ![](https://rc24.xyz/images/forecast_images/0004.png) | 8004 | ![](https://rc24.xyz/images/forecast_images/8004.png) |
