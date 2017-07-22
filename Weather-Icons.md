@@ -20,7 +20,7 @@
 | 0010 | ![](https://rc24.xyz/images/forecast_images/0010.png) | 8010 | ![](https://rc24.xyz/images/forecast_images/0010.png) |
 | 0011 | ![](https://rc24.xyz/images/forecast_images/0011.png) | 8011 | ![](https://rc24.xyz/images/forecast_images/0011.png) |
 | 0012 | ![](https://rc24.xyz/images/forecast_images/0012.png) | 8012 | ![](https://rc24.xyz/images/forecast_images/0012.png) |
-| 0013 | ![](http://rc24.xyz/images/forecast_images/0013.png) | 8013 | ![](http://rc24.xyz/images/forecast_images/0013.png) |
+| 0013 | ![](https://rc24.xyz/images/forecast_images/0013.png) | 8013 | ![](https://rc24.xyz/images/forecast_images/0013.png) |
 | 0014 | ![](https://rc24.xyz/images/forecast_images/0014.png) | 8014 | ![](https://rc24.xyz/images/forecast_images/8014.png) |
 | 0015 | ![](https://rc24.xyz/images/forecast_images/0015.png) | 8015 | ![](https://rc24.xyz/images/forecast_images/0015.png) |
 | 0016 | ![](https://rc24.xyz/images/forecast_images/0016.png) | 8016 | ![](https://rc24.xyz/images/forecast_images/0016.png) |
