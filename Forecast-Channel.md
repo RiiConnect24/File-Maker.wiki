@@ -255,12 +255,13 @@
 :-----:|:-----:|:-----:
 | u8 | Country Code | See [[Country Codes]] for a list of country codes. |
 | u8 | Region Code |  |
-| u8 | Location Code |  |
+| u16 | Location Code |  |
 | u16 | Current Forecast |  |
 | u8 | Unknown |  |
 | u8 | Current Temperature in Celsius |  |
 | u8 | Current Temperature in Fahrenheit |  |
 | u8 | Current Wind Direction | See [[Wind Directions]] for the values. |
 | u8 | Current Wind Speed in Kilometers per Hour |  |
+| u8 | Current Wind Speed in Miles per Hour |  |
 | u16 | Unknown |  |
 | u16 | Unknown |  |
