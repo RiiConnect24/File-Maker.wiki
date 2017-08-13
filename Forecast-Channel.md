@@ -256,6 +256,8 @@
 | u8 | Country Code | See [[Country Codes]] for a list of country codes. |
 | u8 | Region Code |  |
 | u16 | Location Code |  |
+| u32 | Opening Timestamp | Timestamp is minutes since 2000. |
+| u32 | Closing Timestamp | Timestamp is minutes since 2000. |
 | u16 | Current Forecast |  |
 | u8 | Unknown |  |
 | u8 | Current Temperature in Celsius |  |
