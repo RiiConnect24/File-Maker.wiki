@@ -58,6 +58,9 @@
 | u8 | Today Wind Direction | See [[Wind Directions]] for the values. |
 | u8 | Today Wind Speed in Kilometers per Hour |  |
 | u8 | Today Wind Speed in Miles Per Hour |  |
+| u8 | Today UV Index |  |
+| u8 | Today Laundry Index |  |
+| u8 | Today Pollen Count |  |
 | u16 | Tomorrow Forecast |  |
 | u16 | Tomorrow 6 Hour Forecast (12 am to 6 am) |  |
 | u16 | Tomorrow 6 Hour Forecast (6 am to 12 pm) |  |
@@ -78,9 +81,9 @@
 | u8 | Tomorrow Wind Direction | See [[Wind Directions]] for the values. |
 | u8 | Tomorrow Wind Speed in Kilometers per Hour |  |
 | u8 | Tomorrow Wind Speed in Miles per Hour |  |
-| u8 | UV Index |  |
-| u8 | Laundry Index | Only used for the Japanese version of this Channel. |
-| u8 | Pollen Count | Only used for the Japanese version of this Channel. |
+| u8 | Tomorrow UV Index | Unused. |
+| u8 | Tomorrow Laundry Index | Only used for the Japanese version of this Channel. Unused. |
+| u8 | Tomorrow Pollen Count | Only used for the Japanese version of this Channel. Unused. |
 | u8 | Padding |  |
 | u16 | Five Day Forecast Day 1 |  |
 | s8 | Five Day Forecast Day 1 Temperature in Celsius High |  |
@@ -183,9 +186,9 @@
 | u8 | Tomorrow 6 Hour Precipitation (6 pm to 12 am) | Only used for the Japanese version of this Channel. |
 | u8 | Tomorrow Wind Direction | See [[Wind Directions]] for the values. |
 | u8 | Tomorrow Wind Speed in Kilometers per Hour |  |
-| u8 | UV Index |  |
-| u8 | Laundry Index | Only used for the Japanese version of this Channel. |
-| u8 | Pollen Count | Only used for the Japanese version of this Channel. |
+| u8 | Today UV Index |  |
+| u8 | Today Laundry Index | Only used for the Japanese version of this Channel. |
+| u8 | Today Pollen Count | Only used for the Japanese version of this Channel. |
 
 ## Weather Condition Codes Table
 
