@@ -88,8 +88,8 @@ Number|Value
 6 |ANSA 
 
 ## Source Picture Examples
-1|https://imgur.com/I3H59qp
 :-----:|:-----:
+1 |http://imgur.com/I3H59qp
 2 |http://imgur.com/uzwwgsy
 3 |http://imgur.com/heqzeTz
 4 |http://imgur.com/AJAQndN
